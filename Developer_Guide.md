@@ -76,4 +76,7 @@ https://dev.epicgames.com/documentation/en-us/unreal-engine/cross-compiling-for-
 https://dev.epicgames.com/documentation/en-us/unreal-engine/cross-compiling-for-linux?application_version=4.27
 
 
+下载完后，重启编辑器，再重复上面的步骤，编译到linux上，显示输出日志，会发现正在编译。
+![image](https://github.com/user-attachments/assets/16f269ee-c224-4e2e-bc57-4950374ce0eb)
+编译成功后的使用同
 

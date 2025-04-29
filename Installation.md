@@ -40,7 +40,7 @@ git clone https://github.com/9woods123/Airsim_faster_rgbd.git
 2. 打开 Unreal Editor，加载 `uav_sim.uproj` 项目。
 3. 右键生成 Visual Studio 项目（确保安装 **Visual Studio 2022**）。
 4. 双击打开 `uav_sim.sln`，选择 **开发者编辑器（Development Editor）** 和 **Win64** 配置。  
-   ![image](https://github.com/user-attachments/assets/6b9d2e54-b77e-4edc-8785-a437896804cd)
+![image](https://github.com/user-attachments/assets/892f392d-ffea-4273-b441-a71140c0be3d)
 5. 使用 `Ctrl + Shift + B` 编译项目，成功后双击 `uav_sim.uproj` 即可运行。
 
 ---

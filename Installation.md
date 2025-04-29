@@ -11,9 +11,6 @@
    - 在 **Library** 标签页中，点击 **Add Versions** 按钮。
    - 选择 **4.27.2** 版本并安装。
 
-3. **设置 Unreal Engine 为默认版本（可选）**  
-   安装完成后，您可以将 Unreal Engine 4.27.2 设置为默认版本，以确保项目能够兼容并正确运行。
-
 ### 验证安装
 
 在 **Epic Games Launcher** 中找到安装的 **Unreal Engine 4.27.2**，并启动 Unreal Editor，确认安装成功。

@@ -1,21 +1,3 @@
-## 使用预编译版本（推荐）
-
-我们提供了一个 **可直接运行的 Unreal 可执行文件版本**，用户无需额外配置，方便快捷。
-
-### 运行方式（Linux）
-
-1. 访问 [Releases 页面](https://github.com/9woods123/Airsim_faster_rgbd/releases) 下载 Linux 版本压缩包。
-2. 解压后进入目录，并执行以下命令启动游戏：
-
-```bash
-./uav_sim.sh
-```
-
-如果遇到权限问题，使用以下命令修复：
-
-```bash
-chmod +x uav_sim.sh
-```
 
 ### 使用提示
 

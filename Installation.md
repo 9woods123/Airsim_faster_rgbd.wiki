@@ -6,7 +6,7 @@
 ### 步骤：
 
 1. **下载 Epic Games Launcher**  
-   访问 [[Epic Games 官方网站](https://www.epicgames.com/store/en-US/download)](https://www.epicgames.com/store/en-US/download)，下载并安装 **Epic Games Launcher**。
+   访问Epic Games 官方网站，下载并安装 **Epic Games Launcher**。
 
 2. **安装 Unreal Engine 4.27.2**  
    - 打开 **Epic Games Launcher**，登录或创建一个账号。

@@ -17,6 +17,10 @@ Project Settings > Maps & Modes >
 Editor Startup Map / Game Default Map
 ```
 
+第一次运行会有点卡，可以手动点击"构建"来构建世界场景中的光照和渲染，然后点"运行"开始游戏。
+![1745921059138](https://github.com/user-attachments/assets/a16822e8-86cf-4090-b0fc-4cf36e8a5c34)
+
+
 ---
 
 ## **修改传感器或 AirSim 插件**

@@ -1,18 +1,6 @@
-
-### 使用提示
-
-- 默认支持 **AirSim RPC 接口** 和 **优化后的 RGBD 相机接口**。
-- 可与 ROS 桥接项目 [`cmd2airsim`](https://github.com/9woods123/cmd2airsim.git) 配合使用。
-- 按 `C` 键可打开/关闭 RGBD 相机 UI 面板。  
-  ![UI 面板](https://github.com/user-attachments/assets/8560bb4b-0a2f-4aac-9701-754b31dbb529)
-
----
-
-
-
 ## 在自定义地图中使用Airsim飞机
 
-若希望在自己的地图关卡中使用优化后的Airsim飞机，请按以下步骤操作：
+若希望在自己的地图关卡中使用优化后的Airsim飞机，必须按照（Installation）中的操作完成UE Editor的安装，并按以下步骤操作：
 
 ### 操作步骤
 

@@ -1,4 +1,4 @@
-## 🔧 安装 Visual Studio 2022
+## 安装 Visual Studio 2022
 
 本工程基于 **Visual Studio 2022** 编译，确保安装了该版本并选择必要的 SDK，以避免缺少依赖的错误。
 ![屏幕截图 2025-04-29 091853](https://github.com/user-attachments/assets/1d955009-a181-46e7-b6f3-93efa9bc4a66)
@@ -7,9 +7,9 @@
 
 ---
 
-## 🔧 自行编译项目（Windows）
+## 自行编译项目（Windows）
 
-### ✅ 步骤概览
+### 步骤概览
 
 1. 克隆项目：
 
@@ -25,11 +25,31 @@ git clone https://github.com/9woods123/Airsim_faster_rgbd.git
 
 ---
 
-## 🎮 Unreal 设置建议
+## Unreal 设置建议
 
 为了获得更好的性能和帧率，请确保取消固定帧率限制：
 
 ```text
 Project Settings > Engine > General Settings
 Framerate > Use Fixed Frame Rate = false
+```
+
+
+## 使用预编译版本（推荐）
+
+我们提供了一个 **可直接运行的 Unreal 可执行文件版本**，用户无需额外配置，方便快捷。
+
+### 运行方式（Linux）
+
+1. 访问 [Releases 页面](https://github.com/9woods123/Airsim_faster_rgbd/releases) 下载 Linux 版本压缩包。
+2. 解压后进入目录，并执行以下命令启动游戏：
+
+```bash
+./uav_sim.sh
+```
+
+如果遇到权限问题，使用以下命令修复：
+
+```bash
+chmod +x uav_sim.sh
 ```

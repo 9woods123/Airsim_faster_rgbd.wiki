@@ -1,6 +1,6 @@
 ## 在自定义地图中使用Airsim飞机
 
-若希望在自己的地图关卡中使用优化后的Airsim飞机，必须按照（Installation）中的操作完成UE Editor的安装，并按以下步骤操作：
+若希望在自己的地图关卡中使用优化后的Airsim飞机，必须按照[安装指南](Installation)中的操作完成UE Editor的安装，并按以下步骤操作：
 
 ### 操作步骤
 

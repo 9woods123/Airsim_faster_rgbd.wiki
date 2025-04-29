@@ -55,3 +55,25 @@ Editor Startup Map / Game Default Map
  [`cmd2airsim`](https://github.com/9woods123/cmd2airsim.git)
 
 该项目可以实时将优化后的 RGBD 相机图像发布到 ROS，适用于视觉 SLAM、避障、跟踪等应用。
+
+## **软件跨平台打包**
+
+设置打包版本为开发版（development）
+
+![屏幕截图 2025-04-29 163619](https://github.com/user-attachments/assets/a0316716-eea2-470c-adeb-5b10b650c18e)
+
+选择打包到的平台为linux x86
+![屏幕截图 2025-04-29 163554](https://github.com/user-attachments/assets/5dab9de5-bb71-4071-ba1d-52445e13e603)
+
+点击后，如果你未安装交叉编译需要的编译器，则会自动弹窗到
+https://dev.epicgames.com/documentation/en-us/unreal-engine/cross-compiling-for-linux-legacy?application_version=4.27
+
+![image](https://github.com/user-attachments/assets/aa8ab987-9ad9-4c2d-9289-9f337b4ff7a6)
+
+下载对应的编译器版本（4.27对应的是v19 clang-11.0.1-based）
+
+按照这个网页的逻辑安装，并且验证，很简单，就两步。
+https://dev.epicgames.com/documentation/en-us/unreal-engine/cross-compiling-for-linux?application_version=4.27
+
+
+

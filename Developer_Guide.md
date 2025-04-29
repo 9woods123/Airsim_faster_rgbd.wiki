@@ -28,7 +28,7 @@ chmod +x uav_sim.sh
 
 
 
-## 🗺 在自定义地图中使用Airsim飞机
+## 在自定义地图中使用Airsim飞机
 
 若希望在自己的地图关卡中使用优化后的Airsim飞机，请按以下步骤操作：
 
@@ -67,7 +67,7 @@ Editor Startup Map / Game Default Map
 
    ![搜索相机蓝图](https://github.com/user-attachments/assets/44e782f1-7242-45a6-bf31-92ff09ca63cc)
 
-### 🧩 修改相机参数
+### 修改相机参数
 
 1. 打开 `BP_RGB_Camera` 蓝图，选择 `rgbCapture` 组件。
 2. 在右侧的细节面板中，可调整发送频率和 UDP 端口。
@@ -82,6 +82,6 @@ Editor Startup Map / Game Default Map
 
 本项目提供 ROS 集成功能，可以通过以下桥接项目与 ROS 高效集成：
 
-👉 [`cmd2airsim`](https://github.com/9woods123/cmd2airsim.git)
+ [`cmd2airsim`](https://github.com/9woods123/cmd2airsim.git)
 
 该项目可以实时将优化后的 RGBD 相机图像发布到 ROS，适用于视觉 SLAM、避障、跟踪等应用。

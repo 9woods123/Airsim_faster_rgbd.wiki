@@ -49,6 +49,13 @@ Editor Startup Map / Game Default Map
 
    ![相机参数](https://github.com/user-attachments/assets/50a3cdc7-599f-47ca-ba68-d1aedb892d6b)
 
+![1745921107647](https://github.com/user-attachments/assets/ac619a2a-80d1-4601-8e54-386f2381dbf9)
+
+/Sensor/render_target/rgb_rt.rgb_rt
+![1745921216152](https://github.com/user-attachments/assets/a2f4f212-921c-47f3-971d-1fff815931f3)
+
+Depth 相机的设置同理.
+
 ---
 
 

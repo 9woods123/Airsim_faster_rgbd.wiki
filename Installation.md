@@ -20,10 +20,11 @@
 ## 安装 Visual Studio 2022
 
 本工程基于 **Visual Studio 2022** 编译，确保安装了该版本并选择必要的 SDK，以避免缺少依赖的错误。
+请参考[UE4官方配置教程](https://dev.epicgames.com/documentation/zh-cn/unreal-engine/setting-up-visual-studio-for-unreal-engine?application_version=4.27)
 
 ![屏幕截图 2025-04-29 091853](https://github.com/user-attachments/assets/1d955009-a181-46e7-b6f3-93efa9bc4a66)
 ![屏幕截图 2025-04-29 091909](https://github.com/user-attachments/assets/45df2b32-e76b-41e2-bd52-06febd17fc8f)
-![屏幕截图 2025-04-29 085820](https://github.com/user-attachments/assets/2f42c946-192a-4979-9b3a-08ef3c311f51)
+
 
 ---
 
